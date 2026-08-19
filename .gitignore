@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Project artifacts
+*.db
+*.png
+market.db
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
